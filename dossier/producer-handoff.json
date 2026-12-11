@@ -1,0 +1,1088 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "job": "FETAL-EARLY",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:fetal:human-early-fetal-ga09-to-ga16-craniofacial-ossification-midgut-retraction-lobulated-metanephros-suprarenal-cortex-and-bronchial-tree-series-skl2:r3",
+  "producer": "w83-p4-fetal-early-ga09-ga16-complete",
+  "scope": "Eight native clinical LMP-dated stages GA09 through GA16, from late embryonic transition through early fetal maturation. Includes staged craniofacial and long-bone diaphyseal ossification centers, reduction of physiological umbilical bowel herniation, returned bowel beneath the dominant fetal liver, paired lobulated metanephric kidneys with adrenal cortex and retained medulla, a continuous native central neuraxis, and an anatomically attached pseudoglandular tracheobronchial tree with two levels of dichotomy. Fetal peritoneal, pleural and urinary spaces retain distinct wall and organ bounds. The vesicourethral and anorectal routes remain distinct after partition. Both shoulders and hips have continuous shared native skin-tissue root seams in every dated pose. Registered anterior and midline wall openings expose the actual anchored interior.",
+  "openScope": "An original, cross-sectional teaching series with approximate postfertilization ages two weeks shorter than clinical GA from LMP. GA11 models a representative reduction; normal herniation may persist into GA12. GA14 is the canonical whole cut source. Each other age has its own complete native stage leaf and registered offset optical midline. Finite microscopic and caudal crop caps define the sampled extent. The legacy roster label containing cloacal does not imply a common channel in the modeled postpartition pelvis. Collecting system and vesicourethral scope is regional. The native whole signed brick carries coarse tissue occupancy with a neutral mixed cut label; registered local fields qualify the individual physiological spaces. At the peritoneal and airway boundaries the raw sampled routes admit a lattice jump. Exact native triangle checks confirm the local physical paths and exclude the jump through the tissue wall. Study images and patient anatomy are outside this synthetic scope. Clinical deployment remains held.",
+  "selection": {
+    "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/selection.json",
+    "sha256": "7412af013cecede15651fb95871cd19cbadce92dd299733186bd1ab50dc94bd0",
+    "bytes": 19768
+  },
+  "selectionSha256": "7412af013cecede15651fb95871cd19cbadce92dd299733186bd1ab50dc94bd0",
+  "memberKey": "outputs/human-early-fetal-ga09-to-ga16-craniofacial-ossification-midgut-retraction-lobulated-metanephros-suprarenal-cortex-and-bronchial-tree-series-skl2.10d",
+  "primarySha256": "87d0a0eff0906c7aa13f0b95e9978f72cde05f41bc22c5491e4f744608d0a36d",
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:development:fetal:human-early-fetal-ga09-to-ga16-craniofacial-ossification-midgut-retraction-lobulated-metanephros-suprarenal-cortex-and-bronchial-tree-series-skl2:r3#early-fetal-craniospinal-ventricular-csf-lumen": {
+      "member": "outputs/sections/axial-intracerebral-fetal-ventricles.json",
+      "sourceSha256": "a03274d3556a8338ce46ae0a8da4d5a47b8d0699f08b583c7e8faa177e6eef1f",
+      "mode": "enclosed",
+      "genuineLumenTriangles": 7978,
+      "producerCentroidCount": 7979,
+      "excludedBoundaryTriangles": 2,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/physical-centroid-replay.json",
+        "sha256": "26a036884cdf41810b47a66fcbb66a15bdf21995cb0123fa23bb40cd76492966",
+        "bytes": 39984
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/native-anatomical-route-and-final-stage-metrology.json",
+          "sha256": "b9994eaf8584a60906ed44c451574c643ec846bbfdfad84ae504ef6e46152e87",
+          "bytes": 126760
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/physical-centroid-replay.json",
+          "sha256": "26a036884cdf41810b47a66fcbb66a15bdf21995cb0123fa23bb40cd76492966",
+          "bytes": 39984
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/descriptor-registration.json",
+          "sha256": "26fe8c5c007143948aec1a3abfe12d7aa110b6ed9d40e9ec6566e8e461212c17",
+          "bytes": 30430
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:development:fetal:human-early-fetal-ga09-to-ga16-craniofacial-ossification-midgut-retraction-lobulated-metanephros-suprarenal-cortex-and-bronchial-tree-series-skl2:r3#early-fetal-pleuroperitoneal-hepatointestinal-coelom": {
+      "member": "outputs/sections/axial-hepatointestinal-peritoneal-compartment.json",
+      "sourceSha256": "ba2a1dd6006622de6eb585863faefceee72b65737b8b5e44af1d1519eccbf28f",
+      "mode": "enclosed",
+      "genuineLumenTriangles": 14863,
+      "producerCentroidCount": 14864,
+      "excludedBoundaryTriangles": 25,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/physical-centroid-replay.json",
+        "sha256": "26a036884cdf41810b47a66fcbb66a15bdf21995cb0123fa23bb40cd76492966",
+        "bytes": 39984
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/native-anatomical-route-and-final-stage-metrology.json",
+          "sha256": "b9994eaf8584a60906ed44c451574c643ec846bbfdfad84ae504ef6e46152e87",
+          "bytes": 126760
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/physical-centroid-replay.json",
+          "sha256": "26a036884cdf41810b47a66fcbb66a15bdf21995cb0123fa23bb40cd76492966",
+          "bytes": 39984
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/descriptor-registration.json",
+          "sha256": "26fe8c5c007143948aec1a3abfe12d7aa110b6ed9d40e9ec6566e8e461212c17",
+          "bytes": 30430
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:development:fetal:human-early-fetal-ga09-to-ga16-craniofacial-ossification-midgut-retraction-lobulated-metanephros-suprarenal-cortex-and-bronchial-tree-series-skl2:r3#early-fetal-metanephric-pelvicalyceal-and-cloacal-lumen": {
+      "member": "outputs/sections/right-coronal-metanephric-pelvicalyceal.json",
+      "sourceSha256": "b501833f5329fd0103682031a713bcd2ca52cd0b685723b625dcf2dc33472263",
+      "mode": "enclosed",
+      "genuineLumenTriangles": 504,
+      "producerCentroidCount": 505,
+      "excludedBoundaryTriangles": 22,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/physical-centroid-replay.json",
+        "sha256": "26a036884cdf41810b47a66fcbb66a15bdf21995cb0123fa23bb40cd76492966",
+        "bytes": 39984
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/native-anatomical-route-and-final-stage-metrology.json",
+          "sha256": "b9994eaf8584a60906ed44c451574c643ec846bbfdfad84ae504ef6e46152e87",
+          "bytes": 126760
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/physical-centroid-replay.json",
+          "sha256": "26a036884cdf41810b47a66fcbb66a15bdf21995cb0123fa23bb40cd76492966",
+          "bytes": 39984
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/descriptor-registration.json",
+          "sha256": "26fe8c5c007143948aec1a3abfe12d7aa110b6ed9d40e9ec6566e8e461212c17",
+          "bytes": 30430
+        }
+      ],
+      "counterparts": [
+        {
+          "member": "outputs/sections/left-coronal-metanephric-pelvicalyceal.json",
+          "sourceSha256": "25eaa670e9421a8ad5c575d02bae7be6b90f9fc51ee94a551aeddc2ac8724f6b",
+          "mode": "enclosed",
+          "genuineLumenTriangles": 490,
+          "producerCentroidCount": 490,
+          "excludedBoundaryTriangles": 18,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/physical-centroid-replay.json",
+            "sha256": "26a036884cdf41810b47a66fcbb66a15bdf21995cb0123fa23bb40cd76492966",
+            "bytes": 39984
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/native-anatomical-route-and-final-stage-metrology.json",
+              "sha256": "b9994eaf8584a60906ed44c451574c643ec846bbfdfad84ae504ef6e46152e87",
+              "bytes": 126760
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/physical-centroid-replay.json",
+              "sha256": "26a036884cdf41810b47a66fcbb66a15bdf21995cb0123fa23bb40cd76492966",
+              "bytes": 39984
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/descriptor-registration.json",
+              "sha256": "26fe8c5c007143948aec1a3abfe12d7aa110b6ed9d40e9ec6566e8e461212c17",
+              "bytes": 30430
+            }
+          ]
+        }
+      ],
+      "separatePostpartitionPelvicRoutes": [
+        {
+          "member": "outputs/sections/sagittal-postpartition-bladder-and-urethra.json",
+          "sourceSha256": "d06c64002418dd108f4f25f47b1a2eb02d45155eb98e9257ce0928c82f00f7d7",
+          "genuineLumenTriangles": 5349,
+          "separateNativeIri": "urn:qualia:anatomy:medical-atlas:development:fetal:human-early-fetal-ga09-to-ga16-craniofacial-ossification-midgut-retraction-lobulated-metanephros-suprarenal-cortex-and-bronchial-tree-series-skl2:r3#separate-bladder-urethral-lumen"
+        },
+        {
+          "member": "outputs/sections/sagittal-postpartition-anorectal-route.json",
+          "sourceSha256": "3af7c04ff9433d3e3971c7e6bc0d665dc67c479a44eddb1c5d186f8b4756298d",
+          "genuineLumenTriangles": 7296,
+          "separateNativeIri": "urn:qualia:anatomy:medical-atlas:development:fetal:human-early-fetal-ga09-to-ga16-craniofacial-ossification-midgut-retraction-lobulated-metanephros-suprarenal-cortex-and-bronchial-tree-series-skl2:r3#separate-anorectal-lumen"
+        }
+      ]
+    }
+  },
+  "planeReviews": {
+    "midsagittal-ga09-to-ga16-midgut-retraction-and-brain": {
+      "member": "outputs/diagnostics/midsagittal-ga09-to-ga16-midgut-retraction-and-brain.json",
+      "reason": "Exact full GA14 named control. The individually registered regional geometry limits typed picking to the indicated actual fluid compartment.",
+      "nativeWallTriangles": 5182,
+      "planeABCD": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "coronal-fetal-liver-adrenals-and-lobulated-kidneys": {
+      "member": "outputs/diagnostics/coronal-fetal-liver-adrenals-and-lobulated-kidneys.json",
+      "reason": "Posterior exact coronal control shows both renal and suprarenal profiles. The liver occupies a more anterior plane.",
+      "nativeWallTriangles": 3908,
+      "planeABCD": [
+        0,
+        0,
+        1,
+        0.006105
+      ],
+      "registeredVisceralCompanion": "outputs/diagnostics/oblique-coronal-liver-bilateral-adrenals-and-upper-renal-poles.json",
+      "evidence": {
+        "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/native-anatomical-route-and-final-stage-metrology.json",
+        "sha256": "b9994eaf8584a60906ed44c451574c643ec846bbfdfad84ae504ef6e46152e87",
+        "bytes": 126760
+      }
+    },
+    "axial-early-fetal-thoracoabdominal-viscera": {
+      "member": "outputs/diagnostics/axial-early-fetal-thoracoabdominal-viscera.json",
+      "reason": "Exact full GA14 named control. The individually registered regional geometry limits typed picking to the indicated actual fluid compartment.",
+      "nativeWallTriangles": 3790,
+      "planeABCD": [
+        0,
+        1,
+        0,
+        0.00258
+      ]
+    }
+  },
+  "reopenMatch": true,
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/selection.json",
+      "sha256": "7412af013cecede15651fb95871cd19cbadce92dd299733186bd1ab50dc94bd0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/strict/human-early-fetal-ga09-to-ga16-craniofacial-ossification-midgut-retraction-lobulated-metanephros-suprarenal-cortex-and-bronchial-tree-series-skl2.hmc",
+      "sha256": "fa1a7a3955a74c4002084cebff2c784a6a4c46e3500439b5484207d909a6764f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/human-early-fetal-ga09-to-ga16-craniofacial-ossification-midgut-retraction-lobulated-metanephros-suprarenal-cortex-and-bronchial-tree-series-skl2.10d",
+      "sha256": "87d0a0eff0906c7aa13f0b95e9978f72cde05f41bc22c5491e4f744608d0a36d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/human-early-fetal-ga09-to-ga16-craniofacial-ossification-midgut-retraction-lobulated-metanephros-suprarenal-cortex-and-bronchial-tree-series-skl2.sdfb",
+      "sha256": "3158dfdf18c513c680a6a0c13f8afc5d7b1c2d78ae244957584c94c19d841737"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/human-early-fetal-ga09-to-ga16-craniofacial-ossification-midgut-retraction-lobulated-metanephros-suprarenal-cortex-and-bronchial-tree-series-skl2.hmc",
+      "sha256": "fa1a7a3955a74c4002084cebff2c784a6a4c46e3500439b5484207d909a6764f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/element.q42",
+      "sha256": "ce6e505e1f69f3bae752508eb1dca86527a50dcdafa3c10beb05779dd638a8cf"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/human-early-fetal-ga09-to-ga16-craniofacial-ossification-midgut-retraction-lobulated-metanephros-suprarenal-cortex-and-bronchial-tree-series-skl2.q42",
+      "sha256": "87b7117754dfebbbb7f2a697cc2c9cd6484c78dd9ca152685afd7fc3fb8d9f77"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/preview/front-view-assumed.png",
+      "sha256": "793ee2949463b9ebbb34da650ccc21dc6b047e573312c7bb943992f950625418"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/preview/side-view-assumed.png",
+      "sha256": "90797fdbb43f0c747d24766c20e35445ef151bde908a33c348097aefd535f70f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/preview/three-quarter-view-assumed.png",
+      "sha256": "7a6cfe8f7be3e2f953a0edeae9c9456a4ee19031a54075342c01a9e042174f48"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/opened-view/preview/front-view-assumed.png",
+      "sha256": "2a260193bf9b0fe9c6f0e5b41f76620fd9377e7c89178b66784af9a791492803"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/opened-view/preview/side-view-assumed.png",
+      "sha256": "6d0ea045d6c23d3e560ca0484135bdc1ba3cbdef33dd95b082c8bddcfc456473"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/opened-view/preview/three-quarter-view-assumed.png",
+      "sha256": "307e81849d86290676ce14943b16a89c0a15155d8f5c5a973b791416302521bf"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/opened-view/preview/review-receipt.json",
+      "sha256": "6e28cb1ea3d86a33cba803ebdba160519861f089e4744abeb7757a40d01f4206"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/native-anatomical-route-and-final-stage-metrology.json",
+      "sha256": "b9994eaf8584a60906ed44c451574c643ec846bbfdfad84ae504ef6e46152e87"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/physical-centroid-replay.json",
+      "sha256": "26a036884cdf41810b47a66fcbb66a15bdf21995cb0123fa23bb40cd76492966"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/cuts-attached/descriptor-registration.json",
+      "sha256": "26fe8c5c007143948aec1a3abfe12d7aa110b6ed9d40e9ec6566e8e461212c17"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/whole-p/native-topology-probe.json",
+      "sha256": "55e5b3b3127fb26f72a66d504c79ed76c352d92a8a688dfff5fa9c8ae0d0c8d3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/native-rig-readback.json",
+      "sha256": "35d57bb206f66c8893b3291239d2c5fba613c65ce54f722ab7efb62cb97d65f1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/verified-wave81-regional.json",
+      "sha256": "b26f7cd92fb99b2f3059cecd10608bf919de50c2f61d06be858151fe0a3d8733"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/selected-field-p/native-four-joint-seam-readback.json",
+      "sha256": "4de7c61ace3e673e0b3f56d76b7cca90079809a96019882ae90214834cd5b802"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/stage-GA09-q/native-topology-probe.json",
+      "sha256": "7087e383a85315d1ee8ddc7106e768d73d79cfb7a01bef973e5aeed234dd1799"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/stage-GA10-q/native-topology-probe.json",
+      "sha256": "c964cd76e04ead99cac50dc2ac2f305b736d5b0a31d056ec15d372cab37abba1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/stage-GA11-q/native-topology-probe.json",
+      "sha256": "8309b31795992617956b724779ec3b7c803737cfa2778ad8cc8a13d64e74bd86"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/stage-GA12-q/native-topology-probe.json",
+      "sha256": "b16f93d0d78bd4da9f83f2abb07731f2dba50110e5993a91c2433dfaa0e0e6ce"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/stage-GA13-q/native-topology-probe.json",
+      "sha256": "e497025b97674b5422a93a3e6b9f15da2090dc2f4cc2bdc80bbcd69ea4e2c388"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/stage-GA15-p/native-topology-probe.json",
+      "sha256": "4b7bcc2a37181f6405579700be51165fa7725d513ffc17d26fc21cf28d246f6a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/stage-GA16-p/native-topology-probe.json",
+      "sha256": "7941b666d804714baa8a802915289ec0e0acfac023f74f26dbfce1453b7759f3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/strict-member-readback.json",
+      "sha256": "e7c41be369d3d55313c81038522993e14b508018ebdcc9afb35157004b0e988b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/native-output-verification.json",
+      "sha256": "30cd97ef129e3f5a619cf96767ed54e7f7a78c693cca6527821095205624a595"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/native-model-validation.json",
+      "sha256": "6772dcbaf268bcc290b0374e8884938b366e4bdf22a709da70c85a6cbe1d8918"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/native-semantic-replay.json",
+      "sha256": "6d4861ee211002a11fd2997c46698f5b7cc8c95fe21b241b7d344be61a452f53"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/opened-view/registered-opened-view-readback.json",
+      "sha256": "00d6c9cadd7b9f02919cceed3233dd8d1d1e2e2e38ef491e2ffb17b1d007550b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/preview-hmc-member-binding.json",
+      "sha256": "16709c23abceb031d3014fe8e1b73f99592cc91eb45107b0ed44c7ccdde1e13e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/preview/review-receipt.json",
+      "sha256": "96467b451788c4fddad333b1615fde1a46844434fa0c812a37f09c09d85da1f1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA09/whole-stage.10d",
+      "sha256": "72edd91cd8cba78977c510445230bb22fc3efbc56319bc4a7b6a7a894b3cecc3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/verification/GA09-stage-topology.json",
+      "sha256": "7087e383a85315d1ee8ddc7106e768d73d79cfb7a01bef973e5aeed234dd1799"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA09/registered-offset-midline.10d",
+      "sha256": "22064ee7f8779f4afeb7783722d7cf5007837865e9e9c5cb6b044a598ed4c27e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA09/opened-outer-wall-viscera.10d",
+      "sha256": "c4fabd11c593488c48f2e4c00b2790ce7fe9031483622dd63707d98839bc235e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA09/opened-outer-wall-viscera.png",
+      "sha256": "b24bd53d586c04be4098bbff558e1876e019bc31e0102965f47268388b6e185b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA09/registered-midline-open-view.png",
+      "sha256": "dec068039e3323f89adc0693fc0637e31e1d827dc341ee299b431d54ee56c743"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA09/registered-organ-atlas.png",
+      "sha256": "bc1988fd2779490c39eda93dd3d4470a7297b85ed163cb9dbbe4486ec7449804"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA09/whole-fetal-stage.png",
+      "sha256": "d0caf8a7b1184060b208cab99843e991959edf5ecd23331a3e2bd74f548cdc9a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA10/whole-stage.10d",
+      "sha256": "65e00f56b98fc320fe11beb734f5af73d6e4540c03440c9ef803c412f8e82391"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/verification/GA10-stage-topology.json",
+      "sha256": "c964cd76e04ead99cac50dc2ac2f305b736d5b0a31d056ec15d372cab37abba1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA10/registered-offset-midline.10d",
+      "sha256": "443f749c258c97b47f386040ad9f1723481badebe40406836edfc70a218ffd14"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA10/opened-outer-wall-viscera.10d",
+      "sha256": "dafd4a038dfcb47a602eb13af3ca10219ed9cbcfa0a794cf75d9e6a5bdb62265"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA10/opened-outer-wall-viscera.png",
+      "sha256": "127c2a3b64d806113e3271d6d046323c183652b5a319655ed9e13b62d48de72c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA10/registered-midline-open-view.png",
+      "sha256": "2003a8ecd0047eb41b26ee84e8d204164f1053a3ed58f895922e8a1f9bc54a0b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA10/registered-organ-atlas.png",
+      "sha256": "a89e37d514cdb9ec6bff1b67e414774394e95d280552b7105b1f6bb21a30a73b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA10/whole-fetal-stage.png",
+      "sha256": "b450d8e4ed2c686e1ccf78948a309aa20c63ba99f14fae0a5aa6a12bb4221d9c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA11/whole-stage.10d",
+      "sha256": "4a4ac922d15f2d15944f90c5f6582a34b94461860195c79b52c694a4d3f070a4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/verification/GA11-stage-topology.json",
+      "sha256": "8309b31795992617956b724779ec3b7c803737cfa2778ad8cc8a13d64e74bd86"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA11/registered-offset-midline.10d",
+      "sha256": "127f8ad5fd1f1be29cda8495bce3eb16d4ccefe53b014ad2bab7ff49025bd469"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA11/opened-outer-wall-viscera.10d",
+      "sha256": "a2a66ea2614f28ab8a5c31253a92af500f9ec182abb6607325b1f2b89bf60ddb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA11/opened-outer-wall-viscera.png",
+      "sha256": "c0fb75da8c26f20c861dc79fa7292fc644e6036c66908b25ddc396c686cac7d9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA11/registered-midline-open-view.png",
+      "sha256": "7da595291c414d205165acd4724563202d0a215b07d54fc7e720c93c803add8c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA11/registered-organ-atlas.png",
+      "sha256": "90f48bfbeff435adfb3de61760a1f81b281a577593cc8b4b3ab655ee868f031f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA11/whole-fetal-stage.png",
+      "sha256": "d359f3e50cd4e2c55f1c8ad4c5547047eb3f24b54533bf0a2a493292d4c025db"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA12/whole-stage.10d",
+      "sha256": "7606aa4ded0b7879d37ec1044e967da51f400aeee0e7864930fcfd91a1c3bbe7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/verification/GA12-stage-topology.json",
+      "sha256": "b16f93d0d78bd4da9f83f2abb07731f2dba50110e5993a91c2433dfaa0e0e6ce"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA12/registered-offset-midline.10d",
+      "sha256": "9b793c6054ce7965456bc26baa7cba81cbe9d9b17e18d0b47160dd6438c11427"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA12/opened-outer-wall-viscera.10d",
+      "sha256": "e1cefc7923c2e298fbbd60d7a7ad6d66fd1315dc1221b5f58f97a46bb295c5cf"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA12/opened-outer-wall-viscera.png",
+      "sha256": "2d4d8a5cd69a437083c81b3d38f2348a93c4f3094935f325f26be1023306099a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA12/registered-midline-open-view.png",
+      "sha256": "38b323e0ce2cd9d6daa6ddcb6a0b2aad4ca61ac3cbbdaece70eb65fc9b7aa0c2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA12/registered-organ-atlas.png",
+      "sha256": "f0f8efbf905822bddff843a46ee9df7d90888fa5ae33999ff8f79723fe364488"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA12/whole-fetal-stage.png",
+      "sha256": "c0d5217801a7e923c42c08fd55d131ce244544e1d546f16fb9848206a30aa056"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA13/whole-stage.10d",
+      "sha256": "93934eaff8dc7132ee376e0c997f6b15090b6a21414b4b540b6b20c4a8cafff4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/verification/GA13-stage-topology.json",
+      "sha256": "e497025b97674b5422a93a3e6b9f15da2090dc2f4cc2bdc80bbcd69ea4e2c388"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA13/registered-offset-midline.10d",
+      "sha256": "7e3888934a35d0097c00c79005552151da4599be82066930c4ac6e71fef71f47"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA13/opened-outer-wall-viscera.10d",
+      "sha256": "dc0eca41b1c88ead7efc85ac6611a37022147153276295cebe572bb93651767d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA13/opened-outer-wall-viscera.png",
+      "sha256": "d085eeb53832871fcbb959466802d9f882b63ee1617c63a41fb12bf70f04aea4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA13/registered-midline-open-view.png",
+      "sha256": "3d01b570c735327a691dba873a1cce4781fb25c2fa5556c3215091820e044496"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA13/registered-organ-atlas.png",
+      "sha256": "40816b2a284c131773359eb75944c69c8481fae04cbdacbed3b1484425d2b8d9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA13/whole-fetal-stage.png",
+      "sha256": "4d78443f3c8634f88e28cbfc4b375ab46ce72d66d552be6aa372044e0cf8c42d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA14/registered-offset-midline.10d",
+      "sha256": "f6b095ce8a2347f52d47a2bec07e6d2021a0112e4c4efadc20ab864dbeb198dd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA14/opened-outer-wall-viscera.10d",
+      "sha256": "bee47371c5f4fc438bed0dca57c805c1df49d259efa7fd678bb311bd4a7cf0b4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA14/opened-outer-wall-viscera.png",
+      "sha256": "fbc60aacb96fbc2cf739b1fa64bf9b23cc25e246f7e0fa01158a05f93974036d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA14/registered-midline-open-view.png",
+      "sha256": "f7a626b7af7a0ae7373860a4e092f82d65e379a9a1bed27f10cdc206e177f81c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA14/registered-organ-atlas.png",
+      "sha256": "f6c67025df12cfbda342bab94856eca7f8c3de1da02373a7eac064461ec47125"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA14/whole-fetal-stage.png",
+      "sha256": "92c965034728e8d2268091f86ba53bd481e17858b092fa2a39f0f2af682ce77b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA15/whole-stage.10d",
+      "sha256": "2f998f233720ea4d5794816798730cb2cc2d832ab25e8c54635174896a0fa42d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/verification/GA15-stage-topology.json",
+      "sha256": "4b7bcc2a37181f6405579700be51165fa7725d513ffc17d26fc21cf28d246f6a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA15/registered-offset-midline.10d",
+      "sha256": "21ec0e55729e4cd52fdbabb47a898cd974172ca502d279a8206591956d3b86de"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA15/opened-outer-wall-viscera.10d",
+      "sha256": "19db62ddb76f6173005be4c97ae87be22c4be1344fcd2016cd12bea3dcc8b0fa"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA15/opened-outer-wall-viscera.png",
+      "sha256": "4f59931baaee71c5efbf8ea4d38061ab437eda904268470191927323801b5020"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA15/registered-midline-open-view.png",
+      "sha256": "63b5791797b5ea6deddd45277c09b3e7e182bced56be92e65299a044abf5b563"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA15/registered-organ-atlas.png",
+      "sha256": "e9df7048632f2151cae678b18390275a175de83b224f60f821fd83fe8d5c32b1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA15/whole-fetal-stage.png",
+      "sha256": "7a637e1f37f746db22effb0343497fbc68f3e6562da27e62b1dbdde14eb8a214"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA16/whole-stage.10d",
+      "sha256": "c21c6f031e921f959ec53939f15bbf62c0ddb09f79ef309f95d8351bab98d62a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/verification/GA16-stage-topology.json",
+      "sha256": "7941b666d804714baa8a802915289ec0e0acfac023f74f26dbfce1453b7759f3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA16/registered-offset-midline.10d",
+      "sha256": "491e295917a3ddf4f66d5ef90f7e11444ae43667b06246a5881a024eea08695a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA16/opened-outer-wall-viscera.10d",
+      "sha256": "c0e030cd109c9d6404869392e2b21ff455c3c0e8a0f7929af6c1a7c1b6077d09"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA16/opened-outer-wall-viscera.png",
+      "sha256": "29b6bd40648802db7aed4feaa7a5c72d2c2f41cbf4dc368d629a72ed49036b39"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA16/registered-midline-open-view.png",
+      "sha256": "224483f9508e0c342048fc693363e50867c69433b9a75c96b1ed2e9669c99956"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA16/registered-organ-atlas.png",
+      "sha256": "7f1abd15b1a861626d9efb3a797410deac3592aea49bcf3b90a67edf7d5f67e5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/stages/GA16/whole-fetal-stage.png",
+      "sha256": "6d53514633829cd47b3590b79a48e402153554a96c69eba03b7844ce9d72aae0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/airway-tree.10d",
+      "sha256": "2ecd7eda63b6aa669dc84184ee6741a06cf493f5e3bffb1b570f1e58d29029b6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/anorectal-crop.10d",
+      "sha256": "e1fb645d92a32e75ff7e88576289f62b19121fa43c8620d2231f45291c2b2fe0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/bladder-and-urethral-crop.10d",
+      "sha256": "abf370732271c6936139eebd25f20d1b9b2f1cc2296cd9c974a3302485b3467d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/body-wall.10d",
+      "sha256": "6a42ebc36d0613c88e411ed619545838378c35e10ea42091d2a5fd8ec918567b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/central-neuraxis.10d",
+      "sha256": "5701ee9d7116250f59629be2bafb73ba7a95022f766a77bc9712a92b06a8ffeb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/fetal-heart.10d",
+      "sha256": "b7eeee92a873ef1b53566c20336054928814eeed10bd93642eb128cfdd556431"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/fetal-liver.10d",
+      "sha256": "ef72fba7a5e1f501592e172a896c2878a65520c6257f8ec330e317e2363794a4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/hepatointestinal-returned-loops.10d",
+      "sha256": "9e3b61ca7bc0bbb59d0bc59c57110a8f0d1d711aea21dbfd74b313785827b4bd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/left-arm-deep-limit.10d",
+      "sha256": "731efe67693ae5c74169e8728c5ee6844280127afb9291a04c8270bbe0aecf8b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/left-arm-distal-diaphyseal-center.10d",
+      "sha256": "e5f24ee64fbd720d5b9fbf1d35a875fc12e0caa35bba4549756b1a187fae7e89"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/left-arm-proximal-diaphyseal-center.10d",
+      "sha256": "0db010b2565c73d7246e3d4b7bb592d19d8acab0ee9a9520be1e05285539cc77"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/left-clavicular-center.10d",
+      "sha256": "c7a8b52f0de0a7a8f00deded59d3d54a60d20b4f07372efa7600211a86334fec"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/left-frontal-center.10d",
+      "sha256": "e44938cdbc0d2e5b6710d79149c6927926f95cbb127ed0ca8cc6fd64b73e9106"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/left-kidney.10d",
+      "sha256": "a29191b2cbe17fbdbd157d29ae4b5f61e681afa437bc311822d02326265d9fab"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/left-leg-deep-limit.10d",
+      "sha256": "a4c29cd6b6d5fc15fe6c38825242fd3739f25eca23c06fc895654d95e4eb000c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/left-leg-distal-diaphyseal-center.10d",
+      "sha256": "60b4a73055ac2caae9fa774968bf5b9ef3db134efa011c33b612e1e108f724fa"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/left-leg-proximal-diaphyseal-center.10d",
+      "sha256": "e8ebfb1eb969f604b2393d398c97addf13044968670ad7c278ee2ecd84fe18b8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/left-mandibular-center.10d",
+      "sha256": "1bc720ef8d043107e6049b5c834237b2474a4765ec326cee5ce538ada71c1aa6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/left-maxillary-center.10d",
+      "sha256": "f5d53eb0438a67bdd61be3dc4b5f9dbff5f4fc1f8e406c6f0c7852063d6a8ab0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/left-pleural-reflection.10d",
+      "sha256": "3a84deb2ee84da59f67798e7be482b30cc7b9caf1408d4268811329bbd77f86c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/left-suprarenal-cortex.10d",
+      "sha256": "559998d7781b8b021f5f9de72a8df457321c89a7520103f123610c610882b493"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/left-suprarenal-medulla.10d",
+      "sha256": "4225a825a02196ad9f88a66a2238d43917bc8abfa1f9d153f93edad5cdf302f4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/peritoneal-boundary.10d",
+      "sha256": "4caed334872918d2fc5c3611d71721e59e28286d07f79c08fc4dc911a623c195"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/right-arm-deep-limit.10d",
+      "sha256": "6b3b72346f9810b70998377756018a37e28abbd01ce736384c92f539b3892ad3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/right-arm-distal-diaphyseal-center.10d",
+      "sha256": "a22b102ac0dc6d0c79b074a41360adea67bd88d41a1e1bcb96861891b0ca626e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/right-arm-proximal-diaphyseal-center.10d",
+      "sha256": "f3880632f42511de41670af95bb7a594d35c345bc5fe6969e17947399d139af2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/right-clavicular-center.10d",
+      "sha256": "5de3c641b71b35a8629dfab5f1dbb7935e1904a4daf64d653c7f0ffdc8493b53"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/right-frontal-center.10d",
+      "sha256": "b6530adc3400fdd3c02586ecf514871511dad910b56960a1dac55caffef679e9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/right-kidney.10d",
+      "sha256": "ce34946d33f21d6a871dcccb1bb18575a9180c7aad513748978532e4c5765057"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/right-leg-deep-limit.10d",
+      "sha256": "ab5cbb294f695b621a45be61410f0196cd062992b179acab9873d3a0ca80bbf1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/right-leg-distal-diaphyseal-center.10d",
+      "sha256": "a90cf6471feb948c28dca314096f7bcfcfedcdb57611e7569da8d82b2d58bf91"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/right-leg-proximal-diaphyseal-center.10d",
+      "sha256": "b3e866f739db601023d61909dce38548aa5fbb0af5727b350e90d5afb583a9b7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/right-mandibular-center.10d",
+      "sha256": "9c554abb662933b2901bd1bd5739c22103d203829ab985c43430cc20aeab5148"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/right-maxillary-center.10d",
+      "sha256": "7f3db09ccbc707ce52b0155359155eca0f59eadd3f3b63376fdbfd1c99ff5099"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/right-pleural-reflection.10d",
+      "sha256": "d92ecdac298e103ccba199bfd9813d9c45001f7f35a511f5fa8b209aa8e1d1dc"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/right-suprarenal-cortex.10d",
+      "sha256": "52b489c23acf2556aaf950e8ea32095ad76885444cac74f7ad2fc656db4085f6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/right-suprarenal-medulla.10d",
+      "sha256": "dc1c5c8f696daf290c9dba8ee189f717eb3394ec3e350459abe642591b7c4ee8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/rotating-midgut-loop.10d",
+      "sha256": "b1aab69ef73eb0c93f19ea547ded81379b5f328d070fa7dd3b700ea3912b95db"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/components/umbilical-cord-stump.10d",
+      "sha256": "28f10d2553f66c7dbad8296f709e8de3701f614910314bd0095297c6f477e534"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/views/opened-outer-wall-viscera.10d",
+      "sha256": "bee47371c5f4fc438bed0dca57c805c1df49d259efa7fd678bb311bd4a7cf0b4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/views/registered-midline-open-view.10d",
+      "sha256": "f6b095ce8a2347f52d47a2bec07e6d2021a0112e4c4efadc20ab864dbeb198dd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/views/registered-organ-atlas.10d",
+      "sha256": "b8631450ac25c52a886dc207892d002fa70a05452b816493d7b54479b3471209"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/diagnostics/midsagittal-ga09-to-ga16-midgut-retraction-and-brain.json",
+      "sha256": "da66d767db1a848c0275aa4e2b53d11e4a488f2e10c31a16e832ad08c5ea3766"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/diagnostics/coronal-fetal-liver-adrenals-and-lobulated-kidneys.json",
+      "sha256": "cda1e7d55def2fa7b0c6fd57be5a7f7670322c35ed291bd062c7b313ed197d93"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/diagnostics/axial-early-fetal-thoracoabdominal-viscera.json",
+      "sha256": "0ad571dd2df000dc8c6b29c99e122545b0ab2cb1d3aff01f4ad44addb81894c2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/diagnostics/oblique-coronal-liver-bilateral-adrenals-and-upper-renal-poles.json",
+      "sha256": "069c4e24dc28cfb377308b57e475d747eeba10983e1944931982f0334dd92974"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/diagnostics/anterior-offset-coronal-fetal-liver.json",
+      "sha256": "af26bb506c04268eabe07ead9e5ef403bcec5c75a32217702f1865ffc0a6fe1f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/sections/axial-intracerebral-fetal-ventricles.json",
+      "sha256": "69f8b55b97795859c0ca60ca826a5fd85d9363cf464ae9b42e631659e815dd70"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/registered/ventricle/source.10d",
+      "sha256": "a03274d3556a8338ce46ae0a8da4d5a47b8d0699f08b583c7e8faa177e6eef1f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/registered/ventricle/source.sdfb",
+      "sha256": "01e64bfe82ba8783c5b307579e2679a5f176668e6b30bb1be3c6e5fb9521fe70"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/sections/axial-hepatointestinal-peritoneal-compartment.json",
+      "sha256": "21864d3467d52b6bfc6cba9b48a5b3291905521b67b25170b3fe1eb082682c87"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/registered/coelom/source.10d",
+      "sha256": "ba2a1dd6006622de6eb585863faefceee72b65737b8b5e44af1d1519eccbf28f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/registered/coelom/source.sdfb",
+      "sha256": "d9408d04ab8084d7a6cebf706d9882d81f3f0d7d155d4afd99d647fd7beddf9f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/sections/right-coronal-metanephric-pelvicalyceal.json",
+      "sha256": "52eab74a17d13df4520f347e2b3717e22115b7d5740024aee536ad4552d73fc7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/registered/renal/source.10d",
+      "sha256": "b501833f5329fd0103682031a713bcd2ca52cd0b685723b625dcf2dc33472263"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/registered/renal/source.sdfb",
+      "sha256": "c0201bbe7b14d3add8fdb39888b9273ba35b2600dc62503503409613b16c43a6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/sections/left-coronal-metanephric-pelvicalyceal.json",
+      "sha256": "db89f296642c1c923fe83e8799a95c3d616454368673e204d5d32f8e61cfb802"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/registered/renal-left/source.10d",
+      "sha256": "25eaa670e9421a8ad5c575d02bae7be6b90f9fc51ee94a551aeddc2ac8724f6b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/registered/renal-left/source.sdfb",
+      "sha256": "cef31205ba64aa4aa14614e1c8f69b020f1b92b78389304d24b66de11410dee0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/sections/sagittal-postpartition-bladder-and-urethra.json",
+      "sha256": "409fd30df38b4dd37f93df63ab85d37db170d0effcac3cb17fc299404ac79a74"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/registered/bladder/source.10d",
+      "sha256": "d06c64002418dd108f4f25f47b1a2eb02d45155eb98e9257ce0928c82f00f7d7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/registered/bladder/source.sdfb",
+      "sha256": "b535a40d6e479d97f9c84d0345c1e2d04a040f4dfb94c23a25b6fc747800fb65"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/sections/sagittal-postpartition-anorectal-route.json",
+      "sha256": "3fec2ca54f5ff32a284527bacb8b48ba9904bb48e54a2092dcf2ca596a1ac20e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/registered/rectal/source.10d",
+      "sha256": "3af7c04ff9433d3e3971c7e6bc0d665dc67c479a44eddb1c5d186f8b4756298d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/registered/rectal/source.sdfb",
+      "sha256": "6bb260e4acfeaa97f8915ef2539e3cf97072e504927327887b4213b7b3ed324e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/sections/axial-pseudoglandular-tracheal-lumen.json",
+      "sha256": "2246c3a83c82a51f97e1563ff1c711c90e2c9bc804780eece4c8311f85f97122"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/registered/airway/source.10d",
+      "sha256": "4849c40c4d0a4540ff7feb681b8a2c1ac7dd130c6e65e7891939ca4f244be491"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/registered/airway/source.sdfb",
+      "sha256": "4486de16481b75f814cc7b187fd39ee0ec28af89ded0dbe4bc1f17d4c36b26b7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/sections/sagittal-pseudoglandular-tracheal-and-carinal-lumen.json",
+      "sha256": "fc64cf7ff9d19f2ff42fa4b48e457a2574a10cb5142b240ab6770e60916ecdf9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/sections/axial-right-pleural-recess.json",
+      "sha256": "b544989ebed2c62d535da36f4496e6c1955d52e5709d4dc80ece0063743b62f8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/registered/pleura-right/source.10d",
+      "sha256": "052e0c1d35d6f37c6ba106995af583305a9cb30231efc9119a1c6d8dc74a8dab"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/registered/pleura-right/source.sdfb",
+      "sha256": "9621b695e46091527046c93a724036754de1987f07599bcce2368242fa638219"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/sections/axial-left-pleural-recess.json",
+      "sha256": "9cacf80816c8bd5498ce3601acd00ec8f5346148a49f562e71f7b23c30fb90c1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/registered/pleura-left/source.10d",
+      "sha256": "d40a7191c108b3dea2234900b9b1320da24a6e078ebbd8683b5f22cb83656507"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/registered/pleura-left/source.sdfb",
+      "sha256": "3c8d25b54631217f7aaa2e7c3e8ff700e7f8e925a0845d2dfc134cd1d69d8153"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/element.n3",
+      "sha256": "e36f5e03832e5f012286e618897635731119f77d01e705352cb0cb20581dbe5f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/element.q42",
+      "sha256": "ce6e505e1f69f3bae752508eb1dca86527a50dcdafa3c10beb05779dd638a8cf"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/human-early-fetal-ga09-to-ga16-craniofacial-ossification-midgut-retraction-lobulated-metanephros-suprarenal-cortex-and-bronchial-tree-series-skl2.q42",
+      "sha256": "87b7117754dfebbbb7f2a697cc2c9cd6484c78dd9ca152685afd7fc3fb8d9f77"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/element.shacl.ttl",
+      "sha256": "ca0f3af80405794c93cd8f19b86a39d10b5d460a35058fe3e455d2ec87b1033d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/element.shex",
+      "sha256": "cc246592fff439a45a33910501faa5f80771674e018d612bbfe4a2e62b49b204"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/element.rules.n3",
+      "sha256": "caf86139682d442e0c2b12cf23bfbbe472cd3150b923a822e24147f050651ff6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authorship.n3",
+      "sha256": "505a647e461c356da3582c66a9c0f4e7f42c50e1ef5bb8860364c3e8bce0d317"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/manifest.q42.yaml",
+      "sha256": "7d7122421030c502329044d7ec2200fd3cd9a8a3f2c44d6057f936ca4b77c9e3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/native-semantic-replay.json",
+      "sha256": "6d4861ee211002a11fd2997c46698f5b7cc8c95fe21b241b7d344be61a452f53"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/verification/native-anatomical-route-and-final-stage-metrology.json",
+      "sha256": "b9994eaf8584a60906ed44c451574c643ec846bbfdfad84ae504ef6e46152e87"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/verification/physical-centroid-replay.json",
+      "sha256": "26a036884cdf41810b47a66fcbb66a15bdf21995cb0123fa23bb40cd76492966"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/verification/descriptor-registration.json",
+      "sha256": "26fe8c5c007143948aec1a3abfe12d7aa110b6ed9d40e9ec6566e8e461212c17"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/verification/native-topology-probe.json",
+      "sha256": "55e5b3b3127fb26f72a66d504c79ed76c352d92a8a688dfff5fa9c8ae0d0c8d3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/verification/native-rig-readback.json",
+      "sha256": "35d57bb206f66c8893b3291239d2c5fba613c65ce54f722ab7efb62cb97d65f1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/verification/verified-wave81-regional.json",
+      "sha256": "b26f7cd92fb99b2f3059cecd10608bf919de50c2f61d06be858151fe0a3d8733"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/verification/native-four-joint-seam-readback.json",
+      "sha256": "4de7c61ace3e673e0b3f56d76b7cca90079809a96019882ae90214834cd5b802"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/author.py",
+      "sha256": "82119b4e0bfa766882f8fb33ffbce067301d245bf1608b614dc2934abfb727e9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/crossings.py",
+      "sha256": "b5615362f722757af4eeccb1e05569e8a014111cdfc30879efc71794f20f5198"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/limb_readback.py",
+      "sha256": "65b93ccbd1775c2dcb7879ccd5e7d6ef70d60d1afe055b3b3c9f72edcdf2738d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/native.py",
+      "sha256": "e4f58c18b52c222204fcb6df3c2f28daafe9de3a77f68727b7b355093e6aae2f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/native_cap_replay.py",
+      "sha256": "1b49f250f0b31ff984ebdf70dd39b1d7445268d3d6b47fd558ada4233763c272"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/physical.py",
+      "sha256": "82a05c0ce2b643ed829d099b01d8275cfd7fbe38c5795e73afd1f7133155d0bd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/probe.py",
+      "sha256": "27c1231fcf2575f5556b7e8c535638485f9c73868dc9df71a6fc4eb131f946d9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/release.py",
+      "sha256": "045831c529d4af6d61d264377dab19f2ed14fdd4c0164e9b4e42a342fab28fd1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/route_geometry.py",
+      "sha256": "735c643de12a0ba8d9a85c2628576716d67d467f6faa5eea582337e68f415174"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/seam.py",
+      "sha256": "beb9ca4b5ba9566d4cbe34bdf043b06341286188b6bd1f886fe44ba85f6ad809"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/sections.py",
+      "sha256": "92608e0d6deb7292a1e48c8b82f1f007f7ef3b93823d4e714c41da10ad123177"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/semantics.py",
+      "sha256": "04f76cef1cf52bcb2a0472b7303ccbf4b4646fed2a04e21951deaa365464b8d1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/signed_graph.py",
+      "sha256": "cb2f351a87e07f802922e980fd25b30318e499e3d29f190ffdc1d0875fa7da99"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/specimens.py",
+      "sha256": "dd552caaecb5d02d5e4f7bc5d1ceb76d626844255857a6aca95801a2a4ca94c9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/topology.py",
+      "sha256": "0ea5d71fcacb81be89ce2110c67bcfda24b25027e9ae52599cee82bc444d2789"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/selected-field-p.vibe",
+      "sha256": "dda825a853c473d0a75d968ba01b832f6072f04d457ff9531aaa42153dd5b482"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/cuts-attached.vibe",
+      "sha256": "8757ab5fed9e429d27de1d20066d6c68c042287e695ec11ce59fa1edd95d8a85"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/local-airway-j.vibe",
+      "sha256": "de0212027a8f02533320933da1657614130bd112a6ada5d42917bd3b11bb5ea0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/local-bladder-h.vibe",
+      "sha256": "d9367c4cf6c8d0082927bbb3122540d58bfbf0b2179eeb00e749aaa9bc4036b8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/local-coelom-f.vibe",
+      "sha256": "95c13f8bd2686cca3ef77fa7ea708d8346f72518cbda0613cb8e8349428c2200"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/local-pleura-left-f.vibe",
+      "sha256": "32576ec8564344cf66aeae982c15feda244c8aa6f282ac88a6b88ef81ddab8af"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/local-pleura-right-f.vibe",
+      "sha256": "b4f484d2fe1c48e94e3a23fa3aa9f86997881826e848c90b01772dd0d546e419"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/local-rectal-f.vibe",
+      "sha256": "14b1a08d0155ca3b0d2d4b2e6c45f0318c62802ed1f046efc246a257915654a5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/local-renal-f.vibe",
+      "sha256": "902ce2c982953f43fc8cab7e1f6e4bb131841a5817c18968b39404f7110682e2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/local-renal-left-f.vibe",
+      "sha256": "65fe3726a75800dcdb02938121de049001362695da2a36f1ac39ae211f57b28a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/local-ventricle-h.vibe",
+      "sha256": "ef8cb561000db8f7b97aada76dc03378fe603a09dea65d1b91eda230e709c206"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/stage-GA09-q.vibe",
+      "sha256": "e831fc393732c83749a6eae5e1f57ae1a672f1aa6a8f70af77fce3961c2d91e1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/stage-GA10-q.vibe",
+      "sha256": "8cce5d7287d36d82d27dd8a602475a9a9f178adc2ae2e38182596176e0d2acd1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/stage-GA11-q.vibe",
+      "sha256": "e2977eb1962194bc8856a384b7fe793ef5bbf0ed87229628bbec233aa0442502"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/stage-GA12-q.vibe",
+      "sha256": "db47d73c51436bc6a7828ce05b69fe600e436e3cb6a7c15c8eca3880eecd513d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/stage-GA13-q.vibe",
+      "sha256": "8a5295b302be6fa42602beaa2ece055bac80cb433de6744f8ffb6454747e5dd3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/stage-GA15-p.vibe",
+      "sha256": "45de8eea4acf9827d40f7c3f0e4a1ae7962ce32895e1cd47ff465466bb5e2e6a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-early-ga09-ga16-complete-r3/fused/export/authoring/stage-GA16-p.vibe",
+      "sha256": "45d112222b193d4b1c84558b70ab33adf31b862cf58eb452d0918b21a0f2a080"
+    }
+  ]
+}
